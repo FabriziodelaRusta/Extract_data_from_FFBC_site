@@ -4,8 +4,8 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-11-22",
-  "nombre_randonnées": 604,
+  "date_extraction": "2026-11-23",
+  "nombre_randonnées": 606,
   "randonnées": [
     {
       "id": "9471",
@@ -3304,61 +3304,6 @@
           "url": "http://www.ccbellefontaine.be"
         }
       ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "10748",
-      "nom": "Marche du Bois de Mariemont",
-      "date": "2027-01-10",
-      "province": "Hainaut",
-      "code_postal": "7140",
-      "localite": "MORLANWELZ",
-      "texte_calendrier": "Voir plus + Voir moins - Marche du Bois de Mariemont Dimanche 10 Janvier 2027 Hainaut - 7140 MORLANWELZ",
-      "lieu_depart": "Salle Lucien Walraevens",
-      "adresse": "1B Rue de l\\'Enseignement 1b 7140 MORLANWELZ",
-      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1B Rue de l\\'Enseignement 1b 7140 MORLANWELZ",
-      "club": "1401 -  Cycling Team LRY ANDERLUES",
-      "parcours": [
-        {
-          "type": "MARCHE",
-          "distance_km": 20,
-          "denivele": "D+ : N.A",
-          "difficulte": null,
-          "horaires": "08h00 - 10h30",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 17,
-          "denivele": "D+ : N.A",
-          "difficulte": null,
-          "horaires": "08h00 - 10h30",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 13,
-          "denivele": "D+ : N.A",
-          "difficulte": null,
-          "horaires": "08h00 - 10h30",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 7,
-          "denivele": "D+ : N.A",
-          "difficulte": null,
-          "horaires": "08h00 - 10h30",
-          "ravitaillement": null,
-          "tarif": null
-        }
-      ],
-      "remarque": "infos: 0475/810 304 \nleroyalain@skynet.be",
-      "liens_externes": [],
       "latitude": null,
       "longitude": null
     },
@@ -7195,6 +7140,61 @@
           "url": "http://www.silly-cyclo.wixsite.com/welcome"
         }
       ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "10825",
+      "nom": "Marche et Trail Bois Mariemont",
+      "date": "2027-04-04",
+      "province": "Hainaut",
+      "code_postal": "7140",
+      "localite": "MORLANWELZ",
+      "texte_calendrier": "Voir plus + Voir moins - Marche et Trail Bois Mariemont Dimanche 04 Avril 2027 Hainaut - 7140 MORLANWELZ",
+      "lieu_depart": "Salle Lucien Walraevens",
+      "adresse": "1B Rue de l\\'Enseignement 1b 7140 MORLANWELZ",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1B Rue de l\\'Enseignement 1b 7140 MORLANWELZ",
+      "club": "1401 -  Cycling Team LRY ANDERLUES",
+      "parcours": [
+        {
+          "type": "MARCHE",
+          "distance_km": 19,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 10h30",
+          "ravitaillement": null,
+          "tarif": null
+        },
+        {
+          "type": "MARCHE",
+          "distance_km": 15,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 10h30",
+          "ravitaillement": null,
+          "tarif": null
+        },
+        {
+          "type": "MARCHE",
+          "distance_km": 11,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 10h30",
+          "ravitaillement": null,
+          "tarif": null
+        },
+        {
+          "type": "MARCHE",
+          "distance_km": 8,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 10h30",
+          "ravitaillement": null,
+          "tarif": null
+        }
+      ],
+      "remarque": null,
+      "liens_externes": [],
       "latitude": null,
       "longitude": null
     },
@@ -15925,6 +15925,48 @@
       "longitude": null
     },
     {
+      "id": "10769",
+      "nom": "Les Arbres Magiques 150 et 400",
+      "date": "2027-06-26",
+      "province": "Brabant Flamand",
+      "code_postal": "1500",
+      "localite": "HAL Randonnée ULTRA \"Randonneur\"",
+      "texte_calendrier": "Voir plus + Voir moins - Les Arbres Magiques 150 et 400 Samedi 26 Juin 2027 Brabant Flamand - 1500 HAL Randonnée ULTRA \"Randonneur\"",
+      "lieu_depart": "FALCO BIKES & Coffee",
+      "adresse": "3 Klinkaert 1500 HAL",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=3 Klinkaert 1500 HAL",
+      "club": "2108 - FALCO C.C.",
+      "parcours": [
+        {
+          "type": "GRAVEL",
+          "distance_km": 400,
+          "denivele": "D+ : 3500",
+          "difficulte": null,
+          "horaires": "07h00 - 08h00",
+          "ravitaillement": "1",
+          "tarif": "FFBC : 90,00€ / NON FFBC : 91,50€"
+        },
+        {
+          "type": "GRAVEL",
+          "distance_km": 150,
+          "denivele": "D+ : 1500",
+          "difficulte": null,
+          "horaires": "07h00 - 08h00",
+          "ravitaillement": "1",
+          "tarif": "FFBC : 20,00€ / NON FFBC : 21,50€"
+        }
+      ],
+      "remarque": "20-25 % gravel - 400: max 2 jours -150: 15 h-\nsunday 27/6: arrival 400 km (live-tracking) +\nsecond start 150 km- souvenir unique offered",
+      "liens_externes": [
+        {
+          "libelle": "www.falcofietsbar.be",
+          "url": "http://www.falcofietsbar.be"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "id": "10421",
       "nom": "Summer Sport VTT des Collines",
       "date": "2027-06-26",
@@ -16152,61 +16194,6 @@
           "url": "http://www.veloclubtongrenotredame.wordpress.com"
         }
       ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "10817",
-      "nom": "THE VICKYNATOR MARCHE",
-      "date": "2027-06-27",
-      "province": "Hainaut",
-      "code_postal": "7141",
-      "localite": "CARNIERES",
-      "texte_calendrier": "Voir plus + Voir moins - THE VICKYNATOR MARCHE Dimanche 27 Juin 2027 Hainaut - 7141 CARNIERES",
-      "lieu_depart": "Café le Cercle Patria",
-      "adresse": "x Place de Carnières 7141 CARNIERES",
-      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=x Place de Carnières 7141 CARNIERES",
-      "club": "1401 -  Cycling Team LRY ANDERLUES",
-      "parcours": [
-        {
-          "type": "ROUTE",
-          "distance_km": 19,
-          "denivele": "D+ : 337",
-          "difficulte": null,
-          "horaires": "07h30 - 11h00",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "ROUTE",
-          "distance_km": 16,
-          "denivele": "D+ : 310",
-          "difficulte": null,
-          "horaires": "07h30 - 11h00",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 11,
-          "denivele": "D+ : 177",
-          "difficulte": null,
-          "horaires": "07h30 - 11h00",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 7,
-          "denivele": "D+ : 124",
-          "difficulte": null,
-          "horaires": "07h30 - 11h00",
-          "ravitaillement": null,
-          "tarif": null
-        }
-      ],
-      "remarque": "MACHE ET TRAIL POUR LA BNNE CAUS\nPARCOURS CAMPAGNARDS BOISES RUELLES CH DE CAM\nFLECHAGE OPTIMUM",
-      "liens_externes": [],
       "latitude": null,
       "longitude": null
     },
@@ -19786,6 +19773,48 @@
       "longitude": null
     },
     {
+      "id": "10592",
+      "nom": "Tour D arvia",
+      "date": "2027-08-08",
+      "province": "Liège",
+      "code_postal": "4651",
+      "localite": "Herve",
+      "texte_calendrier": "Voir plus + Voir moins - Tour D arvia Dimanche 08 Août 2027 Liège - 4651 Herve",
+      "lieu_depart": "Salle Pierrot Maquinay",
+      "adresse": "20 Rue de Manaihant 4651 Herve",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=20 Rue de Manaihant 4651 Herve",
+      "club": "2310 - C.C. Manaihant",
+      "parcours": [
+        {
+          "type": "ROUTE",
+          "distance_km": 45,
+          "denivele": "D+ : 670",
+          "difficulte": "Moyen",
+          "horaires": "08h00 - 12h00",
+          "ravitaillement": "1",
+          "tarif": "FFBC : 2,00€ / NON FFBC : 3,50€"
+        },
+        {
+          "type": "ROUTE",
+          "distance_km": 20,
+          "denivele": "D+ : 331",
+          "difficulte": "Moyen",
+          "horaires": "08h00 - 12h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 2,00€ / NON FFBC : 3,50€"
+        }
+      ],
+      "remarque": "Randonnée Cyclotouristique à travers \nles villages Herviens\nVélos avec assistance électrique acceptés",
+      "liens_externes": [
+        {
+          "libelle": "https://ccmanaihant.be/",
+          "url": "http://https://ccmanaihant.be/"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "id": "10376",
       "nom": "Sortie du Mardi n° 9",
       "date": "2027-08-10",
@@ -22603,7 +22632,7 @@
           "difficulte": null,
           "horaires": "08h30 - 10h00",
           "ravitaillement": "1",
-          "tarif": "FFBC : 1,50€ / NON FFBC : 3,00€"
+          "tarif": "FFBC : 3,00€ / NON FFBC : 4,50€"
         },
         {
           "type": "EASY",
@@ -22612,7 +22641,7 @@
           "difficulte": null,
           "horaires": "08h30 - 10h00",
           "ravitaillement": "1",
-          "tarif": "FFBC : 0,50€ / NON FFBC : 2,00€"
+          "tarif": "FFBC : 2,00€ / NON FFBC : 3,50€"
         }
       ],
       "remarque": "Classique 4/9,semi permanente du 5/9 au 10/9\nPré inscriptions du 30/8 au 3/9 12h GPX\nBalisé au sol , parking,douches ,vestiaires,",
@@ -24180,6 +24209,39 @@
       ],
       "remarque": null,
       "liens_externes": [],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "10579",
+      "nom": "Groundabout",
+      "date": "2027-09-19",
+      "province": "Brabant Flamand",
+      "code_postal": "1500",
+      "localite": "HAL",
+      "texte_calendrier": "Voir plus + Voir moins - Groundabout Dimanche 19 Septembre 2027 Brabant Flamand - 1500 HAL",
+      "lieu_depart": "FALCO BIKES & Coffee",
+      "adresse": "3 Klinkaert 1500 HAL",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=3 Klinkaert 1500 HAL",
+      "club": "2108 - FALCO C.C.",
+      "parcours": [
+        {
+          "type": "GRAVEL",
+          "distance_km": 85,
+          "denivele": "D+ : 800",
+          "difficulte": null,
+          "horaires": "08h00 - 10h00",
+          "ravitaillement": "1",
+          "tarif": "FFBC : 20,00€ / NON FFBC : 21,50€"
+        }
+      ],
+      "remarque": "koffiekoek au départ/souvenir unique/\nrecovery",
+      "liens_externes": [
+        {
+          "libelle": "www.falcofietsbar.be",
+          "url": "http://www.falcofietsbar.be"
+        }
+      ],
       "latitude": null,
       "longitude": null
     },
