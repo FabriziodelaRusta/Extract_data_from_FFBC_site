@@ -4,7 +4,7 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-11-25",
+  "date_extraction": "2026-11-26",
   "nombre_randonnées": 607,
   "randonnées": [
     {
@@ -25575,7 +25575,7 @@
           "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
         },
         {
-          "type": "FAMILY",
+          "type": "EASY",
           "distance_km": 45,
           "denivele": "D+ : 350",
           "difficulte": null,
@@ -25584,7 +25584,7 @@
           "tarif": "FFBC : 3,00€ / NON FFBC : 4,50€"
         },
         {
-          "type": "EASY",
+          "type": "FAMILY",
           "distance_km": 10,
           "denivele": "D+ : N.A",
           "difficulte": null,
