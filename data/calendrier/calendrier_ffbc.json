@@ -4,8 +4,8 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-11-26",
-  "nombre_randonnées": 607,
+  "date_extraction": "2026-11-27",
+  "nombre_randonnées": 606,
   "randonnées": [
     {
       "id": "9471",
@@ -11958,75 +11958,6 @@
       "longitude": null
     },
     {
-      "id": "10460",
-      "nom": "CYCLOS FAMENNE ARDENNE",
-      "date": "2027-05-22",
-      "province": "Luxembourg",
-      "code_postal": "6900",
-      "localite": "Marche-en-Famenne Brevet à Dénivelé Brevet Cyclo-côteur belge RANDOCOL",
-      "texte_calendrier": "Voir plus + Voir moins - CYCLOS FAMENNE ARDENNE Samedi 22 Mai 2027 Luxembourg - 6900 Marche-en-Famenne Brevet à Dénivelé Brevet Cyclo-côteur belge RANDOCOL",
-      "lieu_depart": "Athenée Royal",
-      "adresse": "x Rue Cornimont 6900 Marche-en-Famenne",
-      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=x Rue Cornimont 6900 Marche-en-Famenne",
-      "club": "3214 - MARCHE-EN-FAMENNE Cyclos de la Famenne",
-      "parcours": [
-        {
-          "type": "BCCB",
-          "distance_km": 203,
-          "denivele": "D+ : 3427",
-          "difficulte": null,
-          "horaires": "06h30 - 09h00",
-          "ravitaillement": "4",
-          "tarif": "FFBC : 6,00€ / NON FFBC : 7,50€"
-        },
-        {
-          "type": "BCCB",
-          "distance_km": 150,
-          "denivele": "D+ : 2600",
-          "difficulte": null,
-          "horaires": "07h00 - 09h00",
-          "ravitaillement": "2",
-          "tarif": "FFBC : 5,00€ / NON FFBC : 6,50€"
-        },
-        {
-          "type": "BAD",
-          "distance_km": 108,
-          "denivele": "D+ : 1656",
-          "difficulte": null,
-          "horaires": "07h00 - 09h00",
-          "ravitaillement": "1",
-          "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
-        },
-        {
-          "type": "BAD",
-          "distance_km": 92,
-          "denivele": "D+ : 1159",
-          "difficulte": null,
-          "horaires": "07h00 - 10h00",
-          "ravitaillement": null,
-          "tarif": "FFBC : 2,00€ / NON FFBC : 3,50€"
-        },
-        {
-          "type": "EASY",
-          "distance_km": 57,
-          "denivele": "D+ : 520",
-          "difficulte": null,
-          "horaires": "08h00 - 10h00",
-          "ravitaillement": null,
-          "tarif": null
-        }
-      ],
-      "remarque": null,
-      "liens_externes": [
-        {
-          "libelle": "cyclosfamenne.marche.be/",
-          "url": "http://cyclosfamenne.marche.be/"
-        }
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
       "id": "10437",
       "nom": "Du Bocq à la Haute Meuse",
       "date": "2027-05-22",
@@ -16475,7 +16406,7 @@
           "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
         },
         {
-          "type": "BRM",
+          "type": "ROUTE",
           "distance_km": 57,
           "denivele": "D+ : 520",
           "difficulte": null,
