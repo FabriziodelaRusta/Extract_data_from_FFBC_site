@@ -4,7 +4,7 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-11-28",
+  "date_extraction": "2026-11-29",
   "nombre_randonnées": 606,
   "randonnées": [
     {
@@ -30256,9 +30256,30 @@
       "code_postal": "7000",
       "localite": "Sur la trace Randonnée ULTRA \"Randonneur\"",
       "texte_calendrier": "Voir plus + Voir moins - ULTRA VTT du Pays des Collines Vendredi 31 Décembre 2027 Hainaut - 7000 Sur la trace Randonnée ULTRA \"Randonneur\"",
-      "erreur_details": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "parcours": [],
-      "liens_externes": []
+      "lieu_depart": "Province de Hainaut",
+      "adresse": "X Au choix 7000 Sur la trace",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=X Au choix 7000 Sur la trace",
+      "club": "55201 - FFBC - ULTRA",
+      "parcours": [
+        {
+          "type": "VTT",
+          "distance_km": 150,
+          "denivele": "D+ : 1800",
+          "difficulte": null,
+          "horaires": "06h00 - 06h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 5,00€ / NON FFBC : 6,50€"
+        }
+      ],
+      "remarque": "délai 19 heures - \nEnvoi de la trace après inscription",
+      "liens_externes": [
+        {
+          "libelle": "velo-liberte.be",
+          "url": "http://velo-liberte.be"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
     },
     {
       "id": "10761",
