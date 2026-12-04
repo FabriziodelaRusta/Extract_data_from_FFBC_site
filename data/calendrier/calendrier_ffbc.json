@@ -4,7 +4,7 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-03",
+  "date_extraction": "2026-12-04",
   "nombre_randonnées": 601,
   "randonnées": [
     {
@@ -4538,8 +4538,8 @@
       "remarque": "B&B Shop\n\nBuvette- ravitos",
       "liens_externes": [
         {
-          "libelle": "users.skynet.be/cyclosquevy/",
-          "url": "http://users.skynet.be/cyclosquevy/"
+          "libelle": "https://cyclo.quevy.eu/",
+          "url": "http://https://cyclo.quevy.eu/"
         }
       ],
       "latitude": null,
@@ -6143,8 +6143,8 @@
       "remarque": "Buvette-ravito\n100km gpx seulement",
       "liens_externes": [
         {
-          "libelle": "users.skynet.be/cyclosquevy/",
-          "url": "http://users.skynet.be/cyclosquevy/"
+          "libelle": "https://cyclo.quevy.eu/",
+          "url": "http://https://cyclo.quevy.eu/"
         }
       ],
       "latitude": null,
@@ -18297,8 +18297,8 @@
       "remarque": "Buvette-ravitos\n114km gpx seulement",
       "liens_externes": [
         {
-          "libelle": "users.skynet.be/cyclosquevy/",
-          "url": "http://users.skynet.be/cyclosquevy/"
+          "libelle": "https://cyclo.quevy.eu/",
+          "url": "http://https://cyclo.quevy.eu/"
         }
       ],
       "latitude": null,
@@ -19854,8 +19854,8 @@
       "remarque": "chapiteau place de Blaregnies",
       "liens_externes": [
         {
-          "libelle": "users.skynet.be/cyclosquevy/",
-          "url": "http://users.skynet.be/cyclosquevy/"
+          "libelle": "https://cyclo.quevy.eu/",
+          "url": "http://https://cyclo.quevy.eu/"
         }
       ],
       "latitude": null,
