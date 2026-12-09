@@ -4,8 +4,8 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-08",
-  "nombre_randonnées": 601,
+  "date_extraction": "2026-12-09",
+  "nombre_randonnées": 602,
   "randonnées": [
     {
       "id": "9475",
@@ -21220,8 +21220,8 @@
       "date": "2027-08-29",
       "province": "Hainaut",
       "code_postal": "7100",
-      "localite": "LA LOUVIERE Brevet à Dénivelé",
-      "texte_calendrier": "Voir plus + Voir moins - LA KIWANIENNE Dimanche 29 Août 2027 Hainaut - 7100 LA LOUVIERE Brevet à Dénivelé",
+      "localite": "LA LOUVIERE Brevet à Dénivelé Challenge Centre Hainaut",
+      "texte_calendrier": "Voir plus + Voir moins - LA KIWANIENNE Dimanche 29 Août 2027 Hainaut - 7100 LA LOUVIERE Brevet à Dénivelé Challenge Centre Hainaut",
       "lieu_depart": "Hall Omnisports de Bouvy",
       "adresse": "127 Rue de Bouvy 7100 LA LOUVIERE",
       "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=127 Rue de Bouvy 7100 LA LOUVIERE",
@@ -23012,6 +23012,61 @@
           "url": "http://www.vclachapelle.be"
         }
       ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "9935",
+      "nom": "L'épineuse",
+      "date": "2027-09-12",
+      "province": "Hainaut",
+      "code_postal": "7134",
+      "localite": "EPINOIS Challenge Centre Hainaut",
+      "texte_calendrier": "Voir plus + Voir moins - L'épineuse Dimanche 12 Septembre 2027 Hainaut - 7134 EPINOIS Challenge Centre Hainaut",
+      "lieu_depart": "Petit Domaine d'Epinois",
+      "adresse": "68 Rue du Bois Tonin 7134 EPINOIS",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=68 Rue du Bois Tonin 7134 EPINOIS",
+      "club": "2105 - VELO CLUB EPINOIS",
+      "parcours": [
+        {
+          "type": "ROUTE",
+          "distance_km": 105,
+          "denivele": "D+ : 900",
+          "difficulte": null,
+          "horaires": "07h00 - 10h00",
+          "ravitaillement": "2",
+          "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
+        },
+        {
+          "type": "ROUTE",
+          "distance_km": 85,
+          "denivele": "D+ : 600",
+          "difficulte": null,
+          "horaires": "07h00 - 10h00",
+          "ravitaillement": "2",
+          "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
+        },
+        {
+          "type": "ROUTE",
+          "distance_km": 65,
+          "denivele": "D+ : 450",
+          "difficulte": null,
+          "horaires": "07h00 - 10h00",
+          "ravitaillement": "1",
+          "tarif": "FFBC : 3,00€ / NON FFBC : 4,50€"
+        },
+        {
+          "type": "ROUTE",
+          "distance_km": 40,
+          "denivele": "D+ : 400",
+          "difficulte": null,
+          "horaires": "07h00 - 10h00",
+          "ravitaillement": "1",
+          "tarif": "FFBC : 2,00€ / NON FFBC : 3,50€"
+        }
+      ],
+      "remarque": "fléchage sur sol - GPS -\ninscriptions sur place",
+      "liens_externes": [],
       "latitude": null,
       "longitude": null
     },
