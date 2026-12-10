@@ -4,7 +4,7 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-09",
+  "date_extraction": "2026-12-10",
   "nombre_randonnées": 602,
   "randonnées": [
     {
@@ -3784,61 +3784,6 @@
       "longitude": null
     },
     {
-      "id": "10632",
-      "nom": "Marche Abbaye d'Aulne",
-      "date": "2027-02-21",
-      "province": "Hainaut",
-      "code_postal": "6110",
-      "localite": "MONTIGNY LE TILLEUL",
-      "texte_calendrier": "Voir plus + Voir moins - Marche Abbaye d'Aulne Dimanche 21 Février 2027 Hainaut - 6110 MONTIGNY LE TILLEUL",
-      "lieu_depart": "CLUB CYCLO MONTIGNY",
-      "adresse": "31 RUE DES FOUGERES 6110 MONTIGNY LE TILLEUL",
-      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=31 RUE DES FOUGERES 6110 MONTIGNY LE TILLEUL",
-      "club": "1401 -  Cycling Team LRY ANDERLUES",
-      "parcours": [
-        {
-          "type": "MARCHE",
-          "distance_km": 19,
-          "denivele": "D+ : 338",
-          "difficulte": null,
-          "horaires": "08h00 - 10h00",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 15,
-          "denivele": "D+ : 283",
-          "difficulte": null,
-          "horaires": "08h00 - 10h00",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 11,
-          "denivele": "D+ : 226",
-          "difficulte": null,
-          "horaires": "08h00 - 10h00",
-          "ravitaillement": null,
-          "tarif": null
-        },
-        {
-          "type": "MARCHE",
-          "distance_km": 6,
-          "denivele": "D+ : 119",
-          "difficulte": null,
-          "horaires": "08h00 - 10h00",
-          "ravitaillement": null,
-          "tarif": null
-        }
-      ],
-      "remarque": "Parcours boisés - fléchage optimum \ninfos: 0475/81 03 04",
-      "liens_externes": [],
-      "latitude": null,
-      "longitude": null
-    },
-    {
       "id": "10596",
       "nom": "Progression fédérale - 40km",
       "date": "2027-02-21",
@@ -7589,7 +7534,7 @@
           "tarif": null
         }
       ],
-      "remarque": "Parking de la gare Gratuit \nPetite Restauration",
+      "remarque": "Parking de la gare Gratuit \nPetite Restauration - \ninfo: 0495/32 22 74",
       "liens_externes": [
         {
           "libelle": "www.braquetbrainois.be",
@@ -27020,6 +26965,61 @@
           "url": "http://www.aux-assemblees.com"
         }
       ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "10632",
+      "nom": "Marche Abbaye d'Aulne",
+      "date": "2027-11-07",
+      "province": "Hainaut",
+      "code_postal": "6110",
+      "localite": "MONTIGNY LE TILLEUL",
+      "texte_calendrier": "Voir plus + Voir moins - Marche Abbaye d'Aulne Dimanche 07 Novembre 2027 Hainaut - 6110 MONTIGNY LE TILLEUL",
+      "lieu_depart": "CLUB CYCLO MONTIGNY",
+      "adresse": "31 RUE DES FOUGERES 6110 MONTIGNY LE TILLEUL",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=31 RUE DES FOUGERES 6110 MONTIGNY LE TILLEUL",
+      "club": "1401 -  Cycling Team LRY ANDERLUES",
+      "parcours": [
+        {
+          "type": "MARCHE",
+          "distance_km": 19,
+          "denivele": "D+ : 338",
+          "difficulte": null,
+          "horaires": "08h00 - 10h00",
+          "ravitaillement": null,
+          "tarif": null
+        },
+        {
+          "type": "MARCHE",
+          "distance_km": 15,
+          "denivele": "D+ : 283",
+          "difficulte": null,
+          "horaires": "08h00 - 10h00",
+          "ravitaillement": null,
+          "tarif": null
+        },
+        {
+          "type": "MARCHE",
+          "distance_km": 11,
+          "denivele": "D+ : 226",
+          "difficulte": null,
+          "horaires": "08h00 - 10h00",
+          "ravitaillement": null,
+          "tarif": null
+        },
+        {
+          "type": "MARCHE",
+          "distance_km": 6,
+          "denivele": "D+ : 119",
+          "difficulte": null,
+          "horaires": "08h00 - 10h00",
+          "ravitaillement": null,
+          "tarif": null
+        }
+      ],
+      "remarque": "Parcours boisés - fléchage optimum \ninfos: 0475/81 03 04",
+      "liens_externes": [],
       "latitude": null,
       "longitude": null
     },
