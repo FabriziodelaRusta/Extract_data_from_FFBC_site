@@ -4,8 +4,8 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-10",
-  "nombre_randonnées": 602,
+  "date_extraction": "2026-12-11",
+  "nombre_randonnées": 604,
   "randonnées": [
     {
       "id": "9475",
@@ -8088,17 +8088,17 @@
       "date": "2027-04-18",
       "province": "Luxembourg",
       "code_postal": "6640",
-      "localite": "Vaux-sur-Sure (Morhet) Brevet à Dénivelé",
-      "texte_calendrier": "Voir plus + Voir moins - Souvenir Marc Ronvaux Dimanche 18 Avril 2027 Luxembourg - 6640 Vaux-sur-Sure (Morhet) Brevet à Dénivelé",
+      "localite": "Vaux-sur-Sure (Morhet)",
+      "texte_calendrier": "Voir plus + Voir moins - Souvenir Marc Ronvaux Dimanche 18 Avril 2027 Luxembourg - 6640 Vaux-sur-Sure (Morhet)",
       "lieu_depart": "Centre sportif Vaux Sur-Sure",
       "adresse": "1 et 3 Chemin des Lauriers 6640 Vaux-sur-Sure (Morhet)",
       "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1 et 3 Chemin des Lauriers 6640 Vaux-sur-Sure (Morhet)",
       "club": "3603 - VAUX-SUR-SURE Vélo-Passion asbl",
       "parcours": [
         {
-          "type": "BAD",
-          "distance_km": 93,
-          "denivele": "D+ : 950",
+          "type": "ROUTE",
+          "distance_km": 75,
+          "denivele": "D+ : 1000",
           "difficulte": null,
           "horaires": "08h00 - 10h00",
           "ravitaillement": "1",
@@ -8106,8 +8106,8 @@
         },
         {
           "type": "ROUTE",
-          "distance_km": 74,
-          "denivele": "D+ : 735",
+          "distance_km": 60,
+          "denivele": "D+ : 750",
           "difficulte": null,
           "horaires": "08h00 - 10h00",
           "ravitaillement": "1",
@@ -8115,15 +8115,15 @@
         },
         {
           "type": "ROUTE",
-          "distance_km": 57,
-          "denivele": "D+ : 525",
+          "distance_km": 40,
+          "denivele": "D+ : 550",
           "difficulte": null,
           "horaires": "08h00 - 10h00",
           "ravitaillement": null,
           "tarif": null
         }
       ],
-      "remarque": "PHILANTHROPIQUE - Bénéfices pour \nla Ligue Belge de la Sclérose en Plaques -\ninscriptions sur place - traçage à la chaux",
+      "remarque": "Bénéfices pour la Ligue Belge de la Sclérose\nen Plaques - Espace sécurisé vélo\nTraçage à la chaux / Douches dispos",
       "liens_externes": [
         {
           "libelle": "www.velo-passion.be",
@@ -8419,6 +8419,57 @@
       "longitude": null
     },
     {
+      "id": "10664",
+      "nom": "FFBC à Ramatuelle 24/04>01/05",
+      "date": "2027-04-24",
+      "province": null,
+      "code_postal": "1332",
+      "localite": "route de Bonne Terrasse F-83350 RAMATUELLE",
+      "texte_calendrier": "Voir plus + Voir moins - FFBC à Ramatuelle 24/04>01/05 Samedi 24 Avril 2027 Luxembourg - F-83350 RAMATUELLE",
+      "lieu_depart": "Village Vacances Ramatuelle",
+      "adresse": "1332 route de Bonne Terrasse F-83350 RAMATUELLE",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1332 route de Bonne Terrasse F-83350 RAMATUELLE",
+      "club": "55105 - F.F.B.C. Luxembourg",
+      "parcours": [
+        {
+          "type": "ROUTE",
+          "distance_km": 50,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "09h00 - 13h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 497,50€ / NON FFBC : 499,00€"
+        },
+        {
+          "type": "GRAVEL",
+          "distance_km": 40,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "09h00 - 13h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 497,50€ / NON FFBC : 499,00€"
+        },
+        {
+          "type": "VTT",
+          "distance_km": 30,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "09h00 - 13h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 497,50€ / NON FFBC : 499,00€"
+        }
+      ],
+      "remarque": "Réservé affiliés FFBC (chambre par 2)\n8J/7N en pension complète - allure libre \nselon distance et pratique des inscrits",
+      "liens_externes": [
+        {
+          "libelle": "https://www.velo-liberte.be/trouvez-un-club/",
+          "url": "http://https://www.velo-liberte.be/trouvez-un-club/"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "id": "10332",
       "nom": "La 31ème Florancy",
       "date": "2027-04-24",
@@ -8542,6 +8593,57 @@
         {
           "libelle": "www.cyclo-club-invictus.be",
           "url": "http://www.cyclo-club-invictus.be"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "10759",
+      "nom": "Ramatuelle 24/04>01/05 (SINGLE)",
+      "date": "2027-04-24",
+      "province": null,
+      "code_postal": "1332",
+      "localite": "route de Bonne Terrasse F-83350 RAMATUELLE",
+      "texte_calendrier": "Voir plus + Voir moins - Ramatuelle 24/04>01/05 (SINGLE) Samedi 24 Avril 2027 Luxembourg - F-83350 RAMATUELLE",
+      "lieu_depart": "Village Vacances Ramatuelle",
+      "adresse": "1332 route de Bonne Terrasse F-83350 RAMATUELLE",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1332 route de Bonne Terrasse F-83350 RAMATUELLE",
+      "club": "55105 - F.F.B.C. Luxembourg",
+      "parcours": [
+        {
+          "type": "ROUTE",
+          "distance_km": 50,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "09h00 - 13h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 647,50€ / NON FFBC : 649,00€"
+        },
+        {
+          "type": "GRAVEL",
+          "distance_km": 40,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "09h00 - 13h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 647,50€ / NON FFBC : 649,00€"
+        },
+        {
+          "type": "VTT",
+          "distance_km": 30,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "09h00 - 13h00",
+          "ravitaillement": null,
+          "tarif": "FFBC : 647,50€ / NON FFBC : 649,00€"
+        }
+      ],
+      "remarque": "réservé affiliés FFBC en chambre SINGLE\n8J/7N en pension complète - Allure libre\nselon pratique et distance au choix",
+      "liens_externes": [
+        {
+          "libelle": "https://www.velo-liberte.be/trouvez-un-club/",
+          "url": "http://https://www.velo-liberte.be/trouvez-un-club/"
         }
       ],
       "latitude": null,
@@ -26375,12 +26477,12 @@
     },
     {
       "id": "10771",
-      "nom": "Sem FFBC à Vaison - chambre SEUL",
+      "nom": "Sej. FFBC à Vaison - chambre SEUL",
       "date": "2027-10-23",
       "province": null,
       "code_postal": "1212",
       "localite": "Chemin de Saume Longue 84110 Vaison-la-Romaine (France)",
-      "texte_calendrier": "Voir plus + Voir moins - Sem FFBC à Vaison - chambre SEUL Samedi 23 Octobre 2027 Luxembourg - 84110 Vaison-la-Romaine (France)",
+      "texte_calendrier": "Voir plus + Voir moins - Sej. FFBC à Vaison - chambre SEUL Samedi 23 Octobre 2027 Luxembourg - 84110 Vaison-la-Romaine (France)",
       "lieu_depart": "Village Vacances Leo Lagrange",
       "adresse": "1212 Chemin de Saume Longue 84110 Vaison-la-Romaine (France)",
       "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1212 Chemin de Saume Longue 84110 Vaison-la-Romaine (France)",
@@ -26393,7 +26495,7 @@
           "difficulte": null,
           "horaires": "09h00 - 13h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 699,00€ / NON FFBC : 700,50€"
+          "tarif": "FFBC : 687,50€ / NON FFBC : 689,00€"
         },
         {
           "type": "GRAVEL",
@@ -26402,7 +26504,7 @@
           "difficulte": null,
           "horaires": "09h00 - 13h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 699,00€ / NON FFBC : 700,50€"
+          "tarif": "FFBC : 687,50€ / NON FFBC : 689,00€"
         },
         {
           "type": "VTT",
@@ -26411,10 +26513,10 @@
           "difficulte": null,
           "horaires": "09h00 - 13h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 699,00€ / NON FFBC : 700,50€"
+          "tarif": "FFBC : 687,50€ / NON FFBC : 689,00€"
         }
       ],
-      "remarque": "8jours/7nuits en pension complète avec\nsupplément 200euros en chambre SEUL\n(chambres limitées)",
+      "remarque": "8jours/7nuits en pension complète\nréservé affilié FFBC en chambre SEUL\nAllure libre selon distance et pratique",
       "liens_externes": [
         {
           "libelle": "https://www.velo-liberte.be/trouvez-un-club/",
@@ -26426,12 +26528,12 @@
     },
     {
       "id": "10549",
-      "nom": "Semaine FFBC à Vaison - 23au30/10",
+      "nom": "Sejour FFBC à Vaison - 23>30/10",
       "date": "2027-10-23",
       "province": null,
       "code_postal": "1212",
       "localite": "Chemin de Saume Longue 84110 Vaison-la-Romaine (France)",
-      "texte_calendrier": "Voir plus + Voir moins - Semaine FFBC à Vaison - 23au30/10 Samedi 23 Octobre 2027 Luxembourg - 84110 Vaison-la-Romaine (France)",
+      "texte_calendrier": "Voir plus + Voir moins - Sejour FFBC à Vaison - 23>30/10 Samedi 23 Octobre 2027 Luxembourg - 84110 Vaison-la-Romaine (France)",
       "lieu_depart": "Village Vacances Leo Lagrange",
       "adresse": "1212 Chemin de Saume Longue 84110 Vaison-la-Romaine (France)",
       "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1212 Chemin de Saume Longue 84110 Vaison-la-Romaine (France)",
@@ -26444,7 +26546,7 @@
           "difficulte": null,
           "horaires": "09h00 - 13h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 499,00€ / NON FFBC : 500,50€"
+          "tarif": "FFBC : 497,50€ / NON FFBC : 499,00€"
         },
         {
           "type": "GRAVEL",
@@ -26453,7 +26555,7 @@
           "difficulte": null,
           "horaires": "09h00 - 13h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 499,00€ / NON FFBC : 500,50€"
+          "tarif": "FFBC : 497,50€ / NON FFBC : 499,00€"
         },
         {
           "type": "VTT",
@@ -26462,10 +26564,10 @@
           "difficulte": null,
           "horaires": "09h00 - 13h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 499,00€ / NON FFBC : 500,50€"
+          "tarif": "FFBC : 497,50€ / NON FFBC : 499,00€"
         }
       ],
-      "remarque": "8jours/7nuits en pension complete\nSorties groupées selon participants et selon\ndistance/pratique : libre de participer.",
+      "remarque": "8jours/7nuits en pension complete\nréservé affiliés FFBC - chambre partagée\nAllure libre selon distance et pratique",
       "liens_externes": [
         {
           "libelle": "https://www.velo-liberte.be/trouvez-un-club/",
