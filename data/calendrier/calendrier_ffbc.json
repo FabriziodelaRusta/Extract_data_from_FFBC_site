@@ -4,7 +4,7 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-13",
+  "date_extraction": "2026-12-14",
   "nombre_randonnées": 604,
   "randonnées": [
     {
@@ -17243,7 +17243,7 @@
           "difficulte": "Très Difficile",
           "horaires": "06h30 - 08h00",
           "ravitaillement": "4",
-          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
+          "tarif": "FFBC : 10,50€ / NON FFBC : 12,00€"
         },
         {
           "type": "BCCB",
@@ -17252,7 +17252,7 @@
           "difficulte": "Très Difficile",
           "horaires": "06h30 - 08h00",
           "ravitaillement": "3",
-          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
+          "tarif": "FFBC : 7,50€ / NON FFBC : 9,00€"
         },
         {
           "type": "BAD",
@@ -17261,7 +17261,7 @@
           "difficulte": "Très Difficile",
           "horaires": "07h30 - 09h00",
           "ravitaillement": "3",
-          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
+          "tarif": "FFBC : 7,00€ / NON FFBC : 8,50€"
         },
         {
           "type": "BAD",
@@ -17270,7 +17270,7 @@
           "difficulte": "Difficile",
           "horaires": "07h30 - 09h00",
           "ravitaillement": "2",
-          "tarif": "FFBC : 5,50€ / NON FFBC : 7,00€"
+          "tarif": "FFBC : 6,00€ / NON FFBC : 7,50€"
         },
         {
           "type": "BAD",
@@ -17279,7 +17279,7 @@
           "difficulte": "Difficile",
           "horaires": "07h30 - 10h00",
           "ravitaillement": "1",
-          "tarif": "FFBC : 4,50€ / NON FFBC : 6,00€"
+          "tarif": "FFBC : 5,00€ / NON FFBC : 6,50€"
         },
         {
           "type": "GRAVEL",
@@ -17288,7 +17288,7 @@
           "difficulte": "Difficile",
           "horaires": "08h30 - 10h00",
           "ravitaillement": "2",
-          "tarif": "FFBC : 3,50€ / NON FFBC : 5,00€"
+          "tarif": "FFBC : 5,00€ / NON FFBC : 6,50€"
         },
         {
           "type": "ROUTE",
@@ -17296,8 +17296,8 @@
           "denivele": "D+ : 500",
           "difficulte": "Moyen",
           "horaires": "09h00 - 10h30",
-          "ravitaillement": null,
-          "tarif": "FFBC : 3,50€ / NON FFBC : 5,00€"
+          "ravitaillement": "1",
+          "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
         },
         {
           "type": "GRAVEL",
@@ -17306,7 +17306,7 @@
           "difficulte": "Moyen",
           "horaires": "08h30 - 10h00",
           "ravitaillement": "1",
-          "tarif": "FFBC : 3,50€ / NON FFBC : 5,00€"
+          "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
         }
       ],
       "remarque": "Vaste parking-Parking vélo gardé et gratuit \nRavitaillements de qualité et à volonté\nNouveaux parcours-Bar et petite restauration",
@@ -21441,7 +21441,7 @@
           "difficulte": null,
           "horaires": "07h30 - 10h00",
           "ravitaillement": "4",
-          "tarif": "FFBC : 6,00€ / NON FFBC : 7,50€"
+          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
         },
         {
           "type": "VTT",
@@ -21450,7 +21450,7 @@
           "difficulte": null,
           "horaires": "08h00 - 10h00",
           "ravitaillement": "2",
-          "tarif": "FFBC : 6,00€ / NON FFBC : 7,50€"
+          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
         },
         {
           "type": "VTT",
@@ -21459,7 +21459,7 @@
           "difficulte": null,
           "horaires": "08h00 - 10h00",
           "ravitaillement": "2",
-          "tarif": "FFBC : 6,00€ / NON FFBC : 7,50€"
+          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
         },
         {
           "type": "VTT",
@@ -21468,7 +21468,7 @@
           "difficulte": null,
           "horaires": "08h30 - 10h00",
           "ravitaillement": "1",
-          "tarif": "FFBC : 5,00€ / NON FFBC : 6,50€"
+          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
         },
         {
           "type": "VTT",
@@ -21477,7 +21477,7 @@
           "difficulte": null,
           "horaires": "08h30 - 10h00",
           "ravitaillement": "1",
-          "tarif": "FFBC : 5,00€ / NON FFBC : 6,50€"
+          "tarif": "FFBC : 6,50€ / NON FFBC : 8,00€"
         }
       ],
       "remarque": "Resto/Bikewash/Tel : +32495121148\nVaste parking  Parking vélos gardé et gratuit\nNouveaux parcours-Bar et petite restauration",
