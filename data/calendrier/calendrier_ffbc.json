@@ -4,7 +4,7 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-20",
+  "date_extraction": "2026-12-21",
   "nombre_randonnées": 604,
   "randonnées": [
     {
@@ -16294,11 +16294,11 @@
       "date": "2027-07-04",
       "province": "Hainaut",
       "code_postal": "7860",
-      "localite": "Lessines",
-      "texte_calendrier": "Voir plus + Voir moins - dans les * entrailles de la terre* Dimanche 04 Juillet 2027 Hainaut - 7860 Lessines",
-      "lieu_depart": "vtt team Lessines",
-      "adresse": "1 chemin d'enghien 7860 Lessines",
-      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1 chemin d'enghien 7860 Lessines",
+      "localite": "LESSINES",
+      "texte_calendrier": "Voir plus + Voir moins - dans les * entrailles de la terre* Dimanche 04 Juillet 2027 Hainaut - 7860 LESSINES",
+      "lieu_depart": "Ancienne caserne des pompiers",
+      "adresse": "54 Rue des 4 Fils Aymon 7860 LESSINES",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=54 Rue des 4 Fils Aymon 7860 LESSINES",
       "club": "2302 - VTT Team Lessines",
       "parcours": [
         {
