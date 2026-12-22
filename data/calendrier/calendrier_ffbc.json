@@ -4,8 +4,8 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-21",
-  "nombre_randonnées": 604,
+  "date_extraction": "2026-12-22",
+  "nombre_randonnées": 606,
   "randonnées": [
     {
       "id": "9475",
@@ -13962,6 +13962,66 @@
       "longitude": null
     },
     {
+      "id": "10534",
+      "nom": "Mémorial Raymond Floche",
+      "date": "2027-06-13",
+      "province": "Hainaut",
+      "code_postal": "7080",
+      "localite": "Eugies",
+      "texte_calendrier": "Voir plus + Voir moins - Mémorial Raymond Floche Dimanche 13 Juin 2027 Hainaut - 7080 Eugies",
+      "lieu_depart": "Taverne Champrés",
+      "adresse": "1 Rue Champré 7080 Eugies",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1 Rue Champré 7080 Eugies",
+      "club": "9566 - LE CHAMP PERDU LA BOUVERIE",
+      "parcours": [
+        {
+          "type": "ROUTE",
+          "distance_km": 110,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 09h30",
+          "ravitaillement": "2",
+          "tarif": null
+        },
+        {
+          "type": "ROUTE",
+          "distance_km": 75,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 09h30",
+          "ravitaillement": "1",
+          "tarif": null
+        },
+        {
+          "type": "GRAVEL",
+          "distance_km": 65,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 09h30",
+          "ravitaillement": "1",
+          "tarif": null
+        },
+        {
+          "type": "ROUTE",
+          "distance_km": 45,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 09h30",
+          "ravitaillement": null,
+          "tarif": null
+        }
+      ],
+      "remarque": "Point Social Ride - départ à 8h30 -  \n GPX uniquement, pas de fléchage - secretaire.champperdu@gmail.com",
+      "liens_externes": [
+        {
+          "libelle": "secretaire.champperdu@gmail.com",
+          "url": "http://secretaire.champperdu@gmail.com"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "id": "10614",
       "nom": "RANDO A-VANCE TEAM",
       "date": "2027-06-13",
@@ -24293,6 +24353,57 @@
         {
           "libelle": "www.facebook.com/ThudiBikers",
           "url": "http://www.facebook.com/ThudiBikers"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "10745",
+      "nom": "La Cérami des Cyclos",
+      "date": "2027-09-25",
+      "province": "Hainaut",
+      "code_postal": "7080",
+      "localite": "Frameries",
+      "texte_calendrier": "Voir plus + Voir moins - La Cérami des Cyclos Samedi 25 Septembre 2027 Hainaut - 7080 Frameries",
+      "lieu_depart": "Frameries",
+      "adresse": "1 Place de Frameries 7080 Frameries",
+      "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=1 Place de Frameries 7080 Frameries",
+      "club": "9566 - LE CHAMP PERDU LA BOUVERIE",
+      "parcours": [
+        {
+          "type": "ROUTE",
+          "distance_km": 75,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 09h30",
+          "ravitaillement": "2",
+          "tarif": null
+        },
+        {
+          "type": "ROUTE",
+          "distance_km": 50,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 09h30",
+          "ravitaillement": "1",
+          "tarif": null
+        },
+        {
+          "type": "FAMILY",
+          "distance_km": 25,
+          "denivele": "D+ : N.A",
+          "difficulte": null,
+          "horaires": "07h30 - 09h30",
+          "ravitaillement": null,
+          "tarif": null
+        }
+      ],
+      "remarque": "info: secretaire.champperdu@gmail.com",
+      "liens_externes": [
+        {
+          "libelle": "secretaire.champperdu@gmail.com",
+          "url": "http://secretaire.champperdu@gmail.com"
         }
       ],
       "latitude": null,
