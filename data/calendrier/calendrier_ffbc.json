@@ -4,7 +4,7 @@
     2026,
     2027
   ],
-  "date_extraction": "2026-12-24",
+  "date_extraction": "2026-12-25",
   "nombre_randonnées": 606,
   "randonnées": [
     {
@@ -15233,12 +15233,12 @@
     },
     {
       "id": "10119",
-      "nom": "La qui pique",
+      "nom": "La Qui Pique",
       "date": "2027-06-26",
       "province": "Namur",
       "code_postal": "5590",
       "localite": "Achêne Brevet à Dénivelé Brevet Cyclo-côteur belge Gran Fondo FFBC",
-      "texte_calendrier": "Voir plus + Voir moins - La qui pique Samedi 26 Juin 2027 Namur - 5590 Achêne Brevet à Dénivelé Brevet Cyclo-côteur belge Gran Fondo FFBC",
+      "texte_calendrier": "Voir plus + Voir moins - La Qui Pique Samedi 26 Juin 2027 Namur - 5590 Achêne Brevet à Dénivelé Brevet Cyclo-côteur belge Gran Fondo FFBC",
       "lieu_depart": "FC Achêne",
       "adresse": "0 rue du cercle de tir 5590 Achêne",
       "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=0 rue du cercle de tir 5590 Achêne",
