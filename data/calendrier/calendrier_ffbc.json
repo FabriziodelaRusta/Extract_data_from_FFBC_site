@@ -3,7 +3,7 @@
   "annees": [
     2027
   ],
-  "date_extraction": "2027-01-01",
+  "date_extraction": "2027-01-02",
   "nombre_randonnées": 529,
   "randonnées": [
     {
@@ -16796,7 +16796,7 @@
           "tarif": "FFBC : 60,00€ / NON FFBC : 61,50€"
         }
       ],
-      "remarque": "Du 12 au 15 août\nBikepacking en autonomie\ntrace, plaque de guidon et T-shirt finisher",
+      "remarque": "Du 12 au 15 août\nBikepacking en autonomie",
       "liens_externes": [
         {
           "libelle": "www.velo-liberte.be",
@@ -16829,7 +16829,7 @@
           "tarif": "FFBC : 118,50€ / NON FFBC : 120,00€"
         }
       ],
-      "remarque": "du 12 au 15 août\nBikepacking en autonomie\nTrace, plaque de guidon, T-shirt finisher",
+      "remarque": "du 12 au 15 août\nBikepacking en autonomie",
       "liens_externes": [
         {
           "libelle": "www.velo-liberte.be",
@@ -25413,7 +25413,7 @@
       "longitude": null
     },
     {
-      "id": "9914",
+      "id": "9957",
       "nom": "03 - Oostende - Maaseik",
       "date": "2027-12-31",
       "province": "Hainaut",
@@ -25446,7 +25446,7 @@
       "longitude": null
     },
     {
-      "id": "9957",
+      "id": "10828",
       "nom": "03 - Oostende - Maaseik",
       "date": "2027-12-31",
       "province": "Hainaut",
@@ -25465,7 +25465,7 @@
           "difficulte": null,
           "horaires": "06h00 - 06h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 2,50€ / NON FFBC : 4,00€"
+          "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
         }
       ],
       "remarque": "Parcours libre - délai 16h\nPeut être roulée toute l'année",
@@ -26205,13 +26205,13 @@
       "longitude": null
     },
     {
-      "id": "9928",
+      "id": "10535",
       "nom": "26 - Maaseik - Virton",
       "date": "2027-12-31",
       "province": "Hainaut",
       "code_postal": "3680",
-      "localite": "MAASEIK Diagonales Randonnée ULTRA \"Randonneur\"",
-      "texte_calendrier": "Voir plus + Voir moins - 26 - Maaseik - Virton Vendredi 31 Décembre 2027 Hainaut - 3680 MAASEIK Diagonales Randonnée ULTRA \"Randonneur\"",
+      "localite": "MAASEIK Diagonales",
+      "texte_calendrier": "Voir plus + Voir moins - 26 - Maaseik - Virton Vendredi 31 Décembre 2027 Hainaut - 3680 MAASEIK Diagonales",
       "lieu_depart": "Centre",
       "adresse": "x Place 3680 MAASEIK",
       "lien_itineraire": "https://www.google.com/maps/search/?api=1&query=x Place 3680 MAASEIK",
@@ -26238,7 +26238,7 @@
       "longitude": null
     },
     {
-      "id": "10535",
+      "id": "10829",
       "nom": "26 - Maaseik - Virton",
       "date": "2027-12-31",
       "province": "Hainaut",
@@ -26251,13 +26251,13 @@
       "club": "2208 - FFBC - DIAGONALES",
       "parcours": [
         {
-          "type": "DIAGONALE",
+          "type": "ROUTE",
           "distance_km": 240,
           "denivele": "D+ : N.A",
           "difficulte": null,
           "horaires": "06h00 - 06h00",
           "ravitaillement": null,
-          "tarif": "FFBC : 2,50€ / NON FFBC : 4,00€"
+          "tarif": "FFBC : 4,00€ / NON FFBC : 5,50€"
         }
       ],
       "remarque": "Parcours libre - délai 16h -\nPeut être roulée toute l'année",
